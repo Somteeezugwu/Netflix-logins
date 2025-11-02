@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .wrapper{
+            display: flex;
+            flex-direction: column;
+        }
+        label{
+            width: 140px;
+            display: block;
+            padding: 0.7rem;
+            border-radius: 8px;
+            box-shadow: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 800;
+            background-color: #00f;
+            color: #fff;
+            text-align: center;
+        }
+        input{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <input type="file" accept="image/*" id="upload">
+
+        <!-- seleting all files -->
+        <input type="file" id="upload"> 
+        <span></span>
+        <label for="upload">Upload picture</label>
+    </div>
+</body>
+</html>

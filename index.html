@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix signin page clone</title>
+    <style>
+        html{
+            box-sizing: border-box;
+            background-color: #010216;
+            color: #fff;
+        }
+        *,*::before,*::after{
+            box-sizing: inherit;
+            padding: 0;
+            margin: 0;
+        }
+        .form-site-wrapper{
+            /* border: 1px solid red; */
+            padding: 1rem;
+            /* width: 30vw; */
+            height: 100vh;
+            margin: 50px auto;
+            background-color: #000;
+        }
+        h3{
+            font-family: sans-serif;
+            font-size: 24px;
+            text-transform: capitalize;
+        }
+        .form-site-input{
+            width: 100%;
+            padding: 14px;
+            font-size: 17px;
+            background-color: #020202;
+            outline: none;
+            border: 1px solid #1a1a1a;
+            color: #fff;
+            font-family: sans-serif;
+            font-weight: 600;
+            margin-top: 1rem;
+            border-radius: 6px;
+        }
+        button{
+            display: block;
+            text-align: center;
+            width: 100%;
+            padding: 12px;
+            background-color: #f00;
+            color: #fff;
+            font-weight: 500;
+            font-family: sans-serif;
+            font-size: 17px;
+            border: none;
+            margin-top: 1rem;
+            border-radius: 6px;
+        }
+        .alternative{
+            display: block;
+            text-align: center;
+            text-transform: uppercase;
+            font-family: sans-serif;
+            margin-top: 1rem;
+        }
+        .signin-code-btn{
+            background-color: #222222;
+        }
+        .password-btn{
+            color: #fff;
+            font-family: sans-serif;
+            display: block;
+            text-align: center;
+            margin-top: 1rem;
+        }
+        label{
+            font-family: sans-serif;
+        }
+        .checkbox-container{
+            /* border: 1px solid red; */
+            margin-top: 1rem;
+        }
+        .signup-container{
+            margin-top: 1rem;
+            font-family: sans-serif;
+        }
+        .signup-btn{
+            color: #fff;
+        }
+        .enclosure{
+            font-family: sans-serif;
+            /* border: 1px solid red; */
+            margin-top: 0.5rem;
+            font-size: 14px;
+            color: #848296;
+        }
+        .learn-more{
+            /* border: 1px solid red; */
+            display: inline-block;
+            margin-top: 0.5rem;
+            color: #3a35d2;
+        }
+
+        @media(min-width:640px){
+            .form-site-wrapper{
+                width: 35vw;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+ <div class="form-site-wrapper">
+    <div><img src="Screenshot_20251017-230713.jpg" alt="Netflix-logo"></div>
+    <div><h3>sign in</h3></div>
+    <form class="form-field">
+        <div>
+            <input type="email" placeholder="Email or mobile number" class="form-site-input">
+        </div>
+        <div>
+            <input type="password" placeholder="Password" class="form-site-input">
+        </div>
+        <div>
+            <button>Sign In</button>
+        </div>
+        <span class="alternative">or</span>
+        <div>
+            <button class="signin-code-btn">Use a Sign-In Code</button>
+        </div>
+    </form>
+    <div><a href="forgot password" class="password-btn">Forgot password?</a></div>
+
+    <div class="checkbox-container">
+    <input type="checkbox" id="remember me"  class="checkbox-btn">
+    <label for="remember me">Remember me</label>
+    </div>
+
+    <div class="signup-container">
+        <span>New to Netflix?</span>
+        <span><a href="#" class="signup-btn">Sign up now</a></span>
+    </div>
+    <div class="enclosure">
+        <p>This page is protected ny Google reCAPTCHA to ensure you're not a bot</p>
+        <p><a href="#" class="learn-more">Learn more.</a></p>
+    </div>
+ </div>
+</body>
+</html>
